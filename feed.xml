@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Haber akışım</title>
+    <link>https://github.com/hewasagoodstalker/haberler-rss</link>
+    <description>Haber akışım</description>
+    <language>tr</language>
+    <lastBuildDate>Tue, 22 Dec 2026 20:30:26 GMT</lastBuildDate>
+    <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>Dirty Wrap</title>
+  <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Yamasız Linux'ta root yetkisi veren açık için istismar kodu yayında.</description>
+</item>
+    <item>
+  <title>Linux TCP</title>
+  <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>9.8 puanlı açığı tetiklemenin ikinci yolu bulundu.</description>
+</item>
+    <item>
+  <title>FFmpeg</title>
+  <link>https://cvefeed.io/vuln/detail/CVE-2026-156408</link>
+  <guid isPermaLink="true">https://cvefeed.io/vuln/detail/CVE-2026-156408</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Yeni filtre açıkları için düzeltilmiş sürüm henüz açıklanmadı.</description>
+</item>
+    <item>
+  <title>Anthropic</title>
+  <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+  <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Claude Opus 5.6 ve Sonnet 5.6 yayınlandı.</description>
+</item>
+    <item>
+  <title>Zararlı skill'ler</title>
+  <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+  <guid isPermaLink="true">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Kodlama ajanları için binlerce zararlı skill bulundu.</description>
+</item>
+    <item>
+  <title>Çip ihracatı</title>
+  <link>https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126</link>
+  <guid isPermaLink="true">https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126</guid>
+  <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
+  <category>Donanım</category>
+  <description>ABD Kongresi yapay zeka çipi paketini Başkan'a gönderdi.</description>
+</item>
+  </channel>
+</rss>
