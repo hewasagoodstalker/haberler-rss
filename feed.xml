@@ -5,7 +5,7 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:30:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:33:26 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
     <item>
   <title>Dirty Wrap</title>
@@ -13,7 +13,7 @@
   <guid isPermaLink="true">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Güvenlik</category>
-  <description>Yamasız Linux'ta root yetkisi veren açık için istismar kodu yayında.</description>
+  <description>Linux çekirdeğinin TLS modülündeki bir açık, makinede kod çalıştırabilen yetkisiz birine root yetkisi veriyor. Saldırı dosyanın yalnızca bellekteki kopyasını değiştirdiği için diskteki bütünlük kontrolleri bunu yakalamayabiliyor. İstismar kodu herkese açık, bildirilmiş saldırı yok; 6.1.195, 6.6.165, 6.12.122, 6.18.68 ve 7.3.9 düzeltmeyi içeriyor.</description>
 </item>
     <item>
   <title>Linux TCP</title>
@@ -21,7 +21,7 @@
   <guid isPermaLink="true">https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Güvenlik</category>
-  <description>9.8 puanlı açığı tetiklemenin ikinci yolu bulundu.</description>
+  <description>9.8 puanlı CVE-2026-98432, yeni IPv4 bağlantıları kurulurken oluşan bir yarış durumu. Google Project Zero'dan Jann Horn, açığın MPTCP olmadan sıradan bir TCP bağlantısıyla da tetiklenebildiğini laboratuvar ortamında gösterdi. Bildirilmiş saldırı yok; düzeltilmiş çekirdeği kurup yeniden başlatmak gerekiyor.</description>
 </item>
     <item>
   <title>FFmpeg</title>
@@ -29,7 +29,7 @@
   <guid isPermaLink="true">https://cvefeed.io/vuln/detail/CVE-2026-156408</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Güvenlik</category>
-  <description>Yeni filtre açıkları için düzeltilmiş sürüm henüz açıklanmadı.</description>
+  <description>lensfun filtresindeki bir taşma hatası, çok büyük kare boyutlarında belleği bozuyor ve çökmeye, muhtemelen kod çalıştırmaya yol açabiliyor. Yalnızca liblensfun ile derlenmiş 4.1 ile 9.1 arası sürümler etkileniyor. Açık uzaktan istismar edilebilir sayılmıyor ve düzeltilmiş sürüm numarası henüz açıklanmadı.</description>
 </item>
     <item>
   <title>Anthropic</title>
@@ -37,7 +37,7 @@
   <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Yapay zeka</category>
-  <description>Claude Opus 5.6 ve Sonnet 5.6 yayınlandı.</description>
+  <description>Claude Opus 5.6 ve Sonnet 5.6 yayınlandı; şirket kodlama, görsel anlama ve dürüstlükte ilerleme bildiriyor. API fiyatları önceki sürümlerle aynı. Güvenlik filtreleri bazı biyoloji, siber güvenlik ve kriptografi sorularını eski bir modele yönlendirebiliyor.</description>
 </item>
     <item>
   <title>Zararlı skill'ler</title>
@@ -45,7 +45,7 @@
   <guid isPermaLink="true">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Güvenlik</category>
-  <description>Kodlama ajanları için binlerce zararlı skill bulundu.</description>
+  <description>JFrog, skills.sh listelerini şişirilmiş indirme sayılarıyla kullanan yaklaşık 9.100 zararlı kodlama ajanı skill'i saydı. Yük, Windows'ta tarayıcı parolalarını, çerezleri ve kripto cüzdan verilerini çalıyor; macOS ve sıradan Linux etkilenmiyor. Kampanya sürüyor, bu yüzden skill kurmadan önce içeriğini okumakta fayda var.</description>
 </item>
     <item>
   <title>Çip ihracatı</title>
@@ -53,7 +53,7 @@
   <guid isPermaLink="true">https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126</guid>
   <pubDate>Tue, 22 Dec 2026 20:27:25 GMT</pubDate>
   <category>Donanım</category>
-  <description>ABD Kongresi yapay zeka çipi paketini Başkan'a gönderdi.</description>
+  <description>ABD Kongresi'nin iki kanadı, gelişmiş yapay zeka çiplerinin Çin gibi ülkelere satışını sıkılaştıran paketi oy birliğiyle geçirdi. Paket ayrıca çiplerde konum takibi istiyor ve çip üretim ekipmanı kurallarını müttefiklerle uyumlaştırmayı hedefliyor. Trump'ın imzalayıp imzalamayacağı belli değil.</description>
 </item>
   </channel>
 </rss>
