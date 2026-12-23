@@ -5,8 +5,56 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:33:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:28:09 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>Apple sıfırıncı gün açığı</title>
+  <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Apple, yedeklemede kullanılan MobileBackup bileşenindeki CVE-2026-145459'u kapattı. Kötü niyetle hazırlanmış bir SQLite veritabanı işlenirken kod çalıştırılabiliyordu. Apple, açığın belirli kişilere yönelik "son derece gelişmiş" bir saldırıda kullanılmış olabileceğini söylüyor; Citizen Lab'in bildirmesi paralı casus yazılımı akla getiriyor, ama bu bağlantı doğrulanmadı. Düzeltme iOS ve iPadOS 27.3.1 ile birlikte macOS, watchOS ve diğer platformların güncel sürümlerinde.</description>
+</item>
+    <item>
+  <title>PyMilvus PyPI saldırısı</title>
+  <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Milvus vektör veritabanının resmi Python kütüphanesinin 3.0.6 sürümü, projenin kendi yayın akışı kötüye kullanılarak kimlik bilgisi çalan kodla PyPI'a yüklendi ve yaklaşık 30 dakika yayında kaldı. Kod, import pymilvus ile çalışıp bulut anahtarlarını, ortam değişkenlerini ve yapay zeka geliştirici araçlarının tokenlarını hedefliyordu. Araştırmacılara göre koddaki bir hata veriyi göndermeden çökmesine yol açıyor, yine de bu sürümü kuranların anahtarlarını değiştirmesi öneriliyor. Güvenli son sürüm 3.0.5.</description>
+</item>
+    <item>
+  <title>OpenWrt arayüz açığı</title>
+  <link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>OpenWrt'nin web sunucusu uhttpd'de 2013'ten beri duran 9.8 puanlı bir açık, giriş yapmadan root olarak komut çalıştırmaya izin veriyor. Saldırganın yönetim arayüzüne erişebilmesi gerekiyor; varsayılan güvenlik duvarı internetten erişimi engelliyor. Düzeltme 25.12.7 sürümünde, 24.10 ve öncesi için yama yok. Bildirilmiş saldırı yok.</description>
+</item>
+    <item>
+  <title>OpenAI GPT-6.2 Cyber</title>
+  <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>OpenAI, açık bulma, yama yazma ve bu yamaları sınama için şimdiye kadarki en güçlü modelini yalnızca seçilmiş müşterilere açtı. Şirketin kendi ölçümüne göre model Chrome'a karşı vakaların %82,7'sinde kod çalıştırmayı başardı; bu rakam bağımsız olarak doğrulanmadı. Model kaynak kod olmadan derlenmiş programları da yamalayabiliyor. OpenAI ayrıca yaygın şifrelemeyi kırmaya yönelik kullanımı sınırlayan korumalar eklediğini söylüyor.</description>
+</item>
+    <item>
+  <title>ShinyHunters iddianamesi</title>
+  <link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Şirketler</category>
+  <description>ABD Adalet Bakanlığı, 60'tan fazla şirketin hacklenmesiyle suçlanan iki Fransız vatandaşı hakkındaki iddianameyi açıkladı. Savcılara göre biri en az 30 kurbandan 30 milyon dolardan fazla fidye istedi ve 6,9 milyon dolardan fazlasını aldı. İkisi BreachForums'u işletmekle de suçlanıyor ve 2025'te Fransa'da tutuklanmışlardı. Bunlar iddia; mahkemede kanıtlanmadı.</description>
+</item>
+    <item>
+  <title>systemd 263</title>
+  <link>https://linuxiac.com/systemd-263-released-with-its-first-rust-written-component</link>
+  <guid isPermaLink="true">https://linuxiac.com/systemd-263-released-with-its-first-rust-written-component</guid>
+  <pubDate>Wed, 23 Dec 2026 10:28:08 GMT</pubDate>
+  <category>Yazılım</category>
+  <description>systemd'nin yeni sürümü, Rust ile yazılmış ilk bileşenini getiriyor: imzalı sistem dosyalarını doğrulamak için sertifikaları açılışta çekirdeğe yükleyen deneysel bir servis. ProtectSystem=strict altında /run dizininin yazılabilir kalması sorunu düzeltildi ve DNS çözücüsü kuantum sonrası DNSSEC imzalarını doğrulayabiliyor. Geliştiricilerin testlerinde journalctl yaklaşık 1,7 kat hızlandı.</description>
+</item>
     <item>
   <title>Dirty Wrap</title>
   <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
