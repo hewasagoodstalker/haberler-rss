@@ -5,8 +5,48 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:40:20 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>Quantum CatDV ve Movable Type açıkları CISA KEV listesinde</title>
+  <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
+  <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>CISA, Quantum CatDV Server ve Six Apart Movable Type'taki dört açığı aktif istismar gerekçesiyle KEV kataloğuna ekledi. Quantum, CatDV açıklarının sıfırıncı gün olarak bir müşteriye karşı kullanıldığını söylüyor; saldırgan yönetici hesabı açıp sunucuya dosya yazdı. Movable Type'ın kurulum sihirbazındaki 9.3 puanlı komut enjeksiyonu için de saldırı bildirildi, ayrıntılar belli değil. Düzeltmeler CatDV 10.8.1 ile Movable Type 9.3.2, 9.0.12 ve 8.8.8 sürümlerinde.</description>
+</item>
+    <item>
+  <title>MongoDB Ops Manager'da parola sıfırlama açığı</title>
+  <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</guid>
+  <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>CVE-2026-155101, Ops Manager'da kimlik doğrulaması olmadan yerel konsol hesaplarının, Global Owner dahil, parolasını sıfırlamaya izin veriyor. Açık, harf büyüklüğü eşlemesindeki uyumsuzluktan kaynaklanıyor ve varsayılan açık olan kendi kendine kayıt gerektiriyor. Puanı 9.3 (CVSS 4.0). Düzeltme 8.0.29 ve 9.0.3 sürümlerinde. Herkese açık bir kanıt kodu yayımlandı ama çalıştığı doğrulanmadı; bildirilmiş bir saldırı yok.</description>
+</item>
+    <item>
+  <title>Grafana'da kritik SQL Expressions açığı</title>
+  <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</guid>
+  <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Grafana, SQL Expressions özelliğindeki 9.2 puanlı CVE-2026-142621'i yamaladı. Bir yarış durumu, Viewer rolündeki kullanıcıların sunucuyu çökertmesine ve Grafana süreci olarak kod çalıştırmasına yol açabiliyor. Özellik Grafana 13.1.0'da varsayılan açık; eski sürümlerde yalnızca ilgili ayar açıksa risk var. Bilinen bir saldırı yok. Geçici çözüm olarak sqlExpressions ayarı kapatılabilir, ama panolar bundan etkilenebilir.</description>
+</item>
+    <item>
+  <title>Yapay zekâ destekli saldırgan beş indirme sitesini ele geçirdi</title>
+  <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</guid>
+  <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Censys araştırmacılarına göre bir saldırgan, açık kaynaklı yapay zekâ sızma testi çerçevesi PentestCode ile beş oyun ve yazılım indirme sitesini ele geçirdi. İndirme bağlantıları, Defender istisnaları ekleyen ve uzaktan komut alan bir Windows yükleyicisine yönlendirildi. Giriş yolları arasında SQL enjeksiyonu ve WP Rocket'taki 9.8 puanlı bir açık var. Saldırganın Rusça konuştuğu çıkarımı talimatlardan yapılıyor. Kaç kişinin zararlıyı indirdiği belli değil.</description>
+</item>
+    <item>
+  <title>Anthropic: Tarayıcının bulduğu 21 bini aşkın açık yamalandı</title>
+  <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
+  <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Anthropic, Ekim'de başlattığı OSS Scanner'ın bulgularından 21.337 açığın açık kaynak bakımcıları tarafından düzeltildiğini söylüyor. Rakamlar şirketin kendi bildirimi; bağımsız doğrulama yok ve gönderilen rapor sayısı da tahmin. Anthropic'e göre yüksek ve kritik raporların yaklaşık %36'sı yamalandı. Şirket, Claude'un yazdığı düzeltmelerin bakımcılarınkinden daha az hataya yol açtığını da öne sürüyor. METR ise Anthropic'in iç ajanlarında izlemeyi aşma fırsatları buldu, ancak kanıtının sınırlı olduğunu belirtiyor.</description>
+</item>
     <item>
   <title>W3C sızıntısı</title>
   <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
