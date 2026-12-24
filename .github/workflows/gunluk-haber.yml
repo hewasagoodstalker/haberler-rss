@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "0 5 * * *"
   workflow_dispatch:
+    inputs:
+      deneme:
+        description: "Deneme: haberleri hazırla ve denetle, ama yayınlama"
+        type: boolean
+        default: false
 
 concurrency:
   group: haber-akisi
@@ -28,9 +33,16 @@ jobs:
       - id: tarih
         run: echo "bugun=$(TZ=Europe/Istanbul date +%F)" >> "$GITHUB_OUTPUT"
 
+      # Seçilen model, action'ın kurduğundan daha yeni bir Claude Code sürümü ister.
+      - name: Claude Code 2.1.354'ü kur
+        run: curl -fsSL https://claude.ai/install.sh | bash -s 2.1.354
+
       - id: claude
         uses: anthropics/claude-code-action@v1
+        env:
+          DISABLE_AUTOUPDATER: "1"
         with:
+          path_to_claude_code_executable: /home/runner/.local/bin/claude
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
           prompt: |
@@ -56,6 +68,8 @@ jobs:
             7. Metin genel okuyucu içindir. Okuyanın kim olduğu ya da hangi yazılımları kullandığı
                hakkında hiçbir şey yazma veya ima etme.
           claude_args: |
+            --model claude-opus-5-6
+            --effort medium
             --permission-mode default
             --max-turns 80
             --allowedTools "WebSearch,WebFetch,Read(./feed.xml)"
@@ -79,6 +93,7 @@ jobs:
         run: python3 -I .github/scripts/publish.py feed.xml
 
       - name: Yalnızca feed.xml'i gönder
+        if: ${{ !inputs.deneme }}
         run: |
           if git diff --quiet -- feed.xml; then
             echo "Eklenecek yeni haber yok."
