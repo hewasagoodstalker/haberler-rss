@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:28:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:17:27 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>DNSSEC doğrulama açığı</title>
+  <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Araştırmacılar BIND, Knot Resolver ve PowerDNS Recursor'ı, var olmayan adlar için sahte adresleri "doğrulanmış" diye döndürmeye ikna etmeyi başardı. Saldırganın yalnızca kendine ait DNSSEC imzalı bir alan adına ihtiyacı var, trafiği dinlemesi gerekmiyor. Sorun varsayılan açık gelen "agresif sentez" önbellek özelliğinden doğuyor; düzeltmeler BIND 9.20.26, Unbound 1.25.2, PowerDNS Recursor 5.4.4 ve Knot Resolver 6.4.1 ile çıktı. Şu ana kadar bilinen bir saldırı yok, puan 7.5.</description>
+</item>
+    <item>
+  <title>Linux çekirdeğine bir günde 548 CVE</title>
+  <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Çekirdek projesi tek günde 548 CVE yayımladı. En dikkat çekeni TUN sürücüsündeki CVE-2026-146388: ad alanı (namespace) oluşturabilen yerel bir kullanıcı çekirdek belleğinden istediği adresi okuyabiliyor ve hata 2012'den beri duruyor. iSCSI hedefinde kimlik doğrulamasız çökme ve perf üzerinden bellek sızdırma açıkları da var. Düzeltmeler 7.4, 7.3.10, 6.18.69 ve 6.12.123 sürümlerinde; 7.1 öncesi çekirdekler için bir ek yama henüz çıkmadı.</description>
+</item>
+    <item>
+  <title>nginx 1.30.9 ile altı açık kapandı</title>
+  <link>https://thecybersecguru.com/advisory/nginx-1-30-9-security-release-six-cves/</link>
+  <guid isPermaLink="true">https://thecybersecguru.com/advisory/nginx-1-30-9-security-release-six-cves/</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>F5, 9 Aralık'ta çıkan nginx 1.30.9 ve 1.31.11 ile altı orta seviye açığı kapattı. Açıkların beşi çalışan süreci çökertebiliyor, biri başlatılmamış bellek sızdırıyor; dördü ve bellek sızıntısı uzaktan, kimlik doğrulaması olmadan tetiklenebiliyor. Varsayılan açık olan TLS 1.3 bağlantılarını etkileyen CVE-2026-141128 en yüksek puanlı olanı (6.5). Aktif saldırı bildirilmedi; eski dallara düzeltme gelmiyor.</description>
+</item>
+    <item>
+  <title>Redis ihlalinde çalınan bilgiler kullanıldı</title>
+  <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Şirketler</category>
+  <description>Redis, 13 Aralık'ta geliştirme sistemlerinden çalınan kimlik bilgileriyle yetkisiz erişim yapıldığını ve denemelerin sürdüğünü doğruladı. Saldırgan, ele geçirdiği GitHub token'larıyla depolara zararlı iş akışları ekledi ve 26 müşteri veritabanının yedeklerinden 8,4 MB veri aldı. Şirket yazılım sürümlerinde değişiklik bulmadı, ama paket deposu imza anahtarını değiştirdi. Kimin yaptığı açıklanmadı.</description>
+</item>
+    <item>
+  <title>DarkSword haber sitelerinde</title>
+  <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>iVerify'a göre DarkSword adlı iOS istismar kiti, Türkiye dahil altı ülkedeki dokuz haber sitesine yerleştirildi. Sayfa açılınca tıklama gerekmeden mesajları, iCloud Anahtar Zinciri parolalarını ve kripto cüzdanlarını çalabiliyor. Yalnızca iOS 18.7.2 ve öncesi hedef alınıyor, iOS 26 ve sonrası etkilenmiyor. Saldırıların Çince konuşan, para odaklı bir gruba ait olduğu orta güvenle söyleniyor (doğrulanmadı).</description>
+</item>
+    <item>
+  <title>WhatsApp'ta kuantuma dayanıklı şifreleme</title>
+  <link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Yazılım</category>
+  <description>Meta, WhatsApp'ın birebir sohbetlerinde hibrit kuantum sonrası şifrelemeyi dağıtmaya başladı. Bu yöntemde yeni algoritma eskisinin üstüne ekleniyor, saldırganın ikisini birden kırması gerekiyor. Grup sohbetleri henüz kapsamda değil ve kullanıcının bir şey yapmasına gerek yok. Meta, şirket genelindeki geçişi 2027 sonuna kadar bitirmeyi hedefliyor.</description>
+</item>
+    <item>
+  <title>Japonya'dan bulut hesaplamaya denetim</title>
+  <link>https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html</link>
+  <guid isPermaLink="true">https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:17:26 GMT</pubDate>
+  <category>Bulut</category>
+  <description>Reuters'a göre Japonya, ülkedeki veri merkezlerinin yurt dışından askeri amaçlı kullanılmasını engellemek için dış ticaret yasasını gelecek yıl değiştirmeyi planlıyor. Bugün yalnızca fiziksel bilgisayar ihracatı denetleniyor, bulut üzerinden sunulan hesaplama gücü kapsam dışı. Yeni kural özellikle yapay zeka geliştiren yabancı kullanıcıları inceleyecek, ama genel bir yasak olmayacak ve e-ticaret gibi olağan kullanımları etkilemeyecek. Üçüncü ülkeler üzerinden çip aracılığı da sıkılaştırılacak.</description>
+</item>
     <item>
   <title>Apple sıfırıncı gün açığı</title>
   <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
