@@ -5,8 +5,16 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:17:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:18:41 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>W3C sızıntısı</title>
+  <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</guid>
+  <pubDate>Thu, 24 Dec 2026 16:18:40 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Bir saldırgan W3C'nin herkese açık HTML doğrulayıcısındaki 9.8 puanlı bir açıkla ağa girdi ve yaklaşık 32 saat içeride kaldı. Hesap parola özetleri kopyalandı, bazı personel e-posta kutuları okundu ya da kopyalandı. Üye kayıtları ve kaynak kod da erişilebilir durumdaydı, ama alındıkları doğrulanmadı. Yayımlanmış standartların değişmediği belirtiliyor. W3C tüm parolaları sıfırladı ve aynı parolayı başka yerde kullananlara onu da değiştirmelerini öneriyor. Açığı kapatan Nu HTML Checker sürümü 26.12.22.</description>
+</item>
     <item>
   <title>DNSSEC doğrulama açığı</title>
   <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
