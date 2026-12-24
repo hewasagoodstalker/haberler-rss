@@ -5,7 +5,7 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:40:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:47:06 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
     <item>
   <title>Quantum CatDV ve Movable Type açıkları CISA KEV listesinde</title>
@@ -13,7 +13,7 @@
   <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
   <pubDate>Thu, 24 Dec 2026 18:40:20 GMT</pubDate>
   <category>Güvenlik</category>
-  <description>CISA, Quantum CatDV Server ve Six Apart Movable Type'taki dört açığı aktif istismar gerekçesiyle KEV kataloğuna ekledi. Quantum, CatDV açıklarının sıfırıncı gün olarak bir müşteriye karşı kullanıldığını söylüyor; saldırgan yönetici hesabı açıp sunucuya dosya yazdı. Movable Type'ın kurulum sihirbazındaki 9.3 puanlı komut enjeksiyonu için de saldırı bildirildi, ayrıntılar belli değil. Düzeltmeler CatDV 10.8.1 ile Movable Type 9.3.2, 9.0.12 ve 8.8.8 sürümlerinde.</description>
+  <description>CISA, Quantum CatDV Server ve Six Apart Movable Type'taki dört açığı aktif istismar gerekçesiyle KEV kataloğuna ekledi. Quantum, CatDV açıklarının sıfırıncı gün olarak bir müşteriye karşı kullanıldığını söylüyor; saldırgan yönetici hesabı açıp sunucuya dosya yazdı. Movable Type'ın kurulum sihirbazındaki 9.3 puanlı komut enjeksiyonu için de saldırı bildirildi, ayrıntılar belli değil. Düzeltmeler CatDV 10.8.1 ile Movable Type 9.3.3, 9.0.13 ve 8.8.9 sürümlerinde.</description>
 </item>
     <item>
   <title>MongoDB Ops Manager'da parola sıfırlama açığı</title>
