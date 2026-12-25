@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:47:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:54:49 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>PaperCut'ta yamasız sıfırıncı gün açıkları istismar ediliyor</title>
+  <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>PaperCut, internete açık NG/MF baskı yönetim sunucularında birden fazla sıfırıncı gün açığının hedefli saldırılarda kullanıldığını duyurdu. Şirket, çok adımlı saldırıların yapay zekâyla üretildiğini söylüyor; saldırgan ve etkilenen sunucu sayısı açıklanmadı. Düzeltmelerin 28 Aralık'ta 26.0.8 ve 25.0.15 sürümleriyle gelmesi bekleniyor, 24 ve öncesine yama çıkmayacak. O zamana dek sunucuların internet erişiminin kesilmesi ve ele geçirilme izlerinin aranması öneriliyor.</description>
+</item>
+    <item>
+  <title>Trellix HX'te üç kritik açık saldırılarda kullanılıyor</title>
+  <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Hollanda siber güvenlik merkezi NCSC-NL, Trellix HX cihazlarındaki açıkların kimlik doğrulaması olmadan istismar edildiğini bildirdi. En ağırı olan 10.0 puanlı CVE-2026-13403, HX konsolunda komut çalıştırmaya izin verebiliyor; diğer ikisi 9.2 puanlı kimlik doğrulama atlatma açıkları. Trellix, az sayıda müşteride aktif istismar bildirimi aldığını söylüyor. Şirket güncellemelerin hemen kurulmasını, HX-DMZ cihazlarının ağdan ayrılıp HX-DMZ HF1 yamasının uygulanmasını öneriyor.</description>
+</item>
+    <item>
+  <title>Windows'ta SMB imzalamayı aşan açığa henüz yama yok</title>
+  <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Microsoft, Windows 11 ile Windows Server 2022 ve 2025'i etkileyen CVE-2026-126983 için uyardı. AES-GMAC ile imzalanan bir SMB oturumunun trafiğini yakalayan saldırgan, imzaları taklit edip kullanıcının erişebildiği dosyaları okuyabiliyor ya da değiştirebiliyor. Bilinen bir saldırı yok, güncelleme hazırlanıyor. Geçici önlemler arasında SMB şifrelemesini zorunlu kılmak var. Samba aynı sorunu 4.25.3, 4.24.10 ve 4.23.14 sürümlerinde giderdi, ancak bu Windows'u korumuyor.</description>
+</item>
+    <item>
+  <title>Debian ve Ubuntu'nun anacron paketinde arka kapı bulundu</title>
+  <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Google araştırmacısı Charlie Schaezlein, anacron paketinin 2.3-46 ile 2.3-53 arası sürümlerinde gizlenmiş bir arka kapı buldu. Aralık 2025'te hata düzeltmesi gibi eklenen kod, geçici dizinde özeti eşleşen 4 KB'lık bir dosya bulursa içeriğini root olarak çalıştırıyor. Ubuntu 26.10'daki paket de etkilenenler arasında. CVE-2026-159651 olarak izlenen değişiklik 2.3-53.1 sürümünde geri alındı. Arkasında kimin olduğu ve kullanılıp kullanılmadığı bilinmiyor.</description>
+</item>
+    <item>
+  <title>AirDrop açığı iPhone'da dosyaları onaysız açtırabiliyordu</title>
+  <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Calif araştırmacıları, Apple'ın sertifika denetimindeki CVE-2026-114015 ile yakındaki bir saldırganın iPhone'a dokunuş gerekmeden PDF gönderip açtırabildiğini gösterdi. Saldırganın, telefon sahibinin Apple hesabına ait bazı kayıtları elde etmesi gerekiyor. Sertifika hatası iOS 27.3.1 ve 18.7.13'te düzeltildi. Araştırmacılar, benzer sonuç veren ayrı bir hatanın 27.3.1'de sürdüğünü söylüyor. Telefonu tümüyle ele geçirdikleri iddiası doğrulanmadı; gerçek bir saldırı bildirilmedi.</description>
+</item>
+    <item>
+  <title>Trump çip ihracatı yasasını imzalayacağını söyledi</title>
+  <link>https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation</link>
+  <guid isPermaLink="true">https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Donanım</category>
+  <description>ABD Başkanı Trump, Çin'in gelişmiş yapay zekâ çiplerine erişimini sıkılaştıran ve Kongre'den oy birliğiyle geçen yasayı imzalayacağını açıkladı. Trump, salı günü yasanın ABD çip sektörüne zarar vereceğini söylemişti. Çin'in Washington Büyükelçiliği kararlı karşı önlemler alınacağını bildirdi. Reuters'a göre Pekin, nadir toprak elementlerine yeni ihracat kısıtlamaları getirmeyi değerlendiriyor. İki ülke arasındaki ticaret ateşkesi ise altı ay uzatıldı, ancak ihracat denetimlerini kapsamıyor.</description>
+</item>
+    <item>
+  <title>Hollanda'da mahkeme Meta'nın akıllı gözlük satışını yasakladı</title>
+  <link>https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/</link>
+  <guid isPermaLink="true">https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/</guid>
+  <pubDate>Fri, 25 Dec 2026 11:54:49 GMT</pubDate>
+  <category>Şirketler</category>
+  <description>Amsterdam'daki bir mahkeme, Meta'nın akıllı gözlüklerinin Hollanda'da satışını mahremiyet gerekçesiyle yasakladı. Mahkeme, gözlüklerin insanları fark ettirmeden kaydetmek için de kullanıldığını yeterince inandırıcı buldu. Meta, ülkede yaşayanların kayıtlarını yapay zekâ eğitiminde de kullanamayacak. İhlal halinde günlük 100 bin avroya kadar ceza uygulanabilecek. Kararın hatalı bir değerlendirmeye dayandığını savunan Meta, temyize gideceğini açıkladı.</description>
+</item>
     <item>
   <title>Quantum CatDV ve Movable Type açıkları CISA KEV listesinde</title>
   <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
