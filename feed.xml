@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:54:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:25:16 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>Adminer'da giriş gerektirmeyen kritik açık kapatıldı</title>
+  <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Veritabanı yönetim aracı Adminer'ın 6.3.3 ve öncesi tüm sürümlerindeki 9.8 puanlı açık, giriş yapmadan sunucuda kod çalıştırmaya izin verebiliyor. Saldırı için pdo_pgsql sürücüsü ve dışarıya bağlantı izni gibi koşullar gerekiyor. 6.3.4 sürümü bunu ve veritabanı dökümü içe aktarmadaki ikinci bir açığı kapatıyor. Haber yayımlandığında resmi Docker imajının latest etiketi hâlâ açıklı 6.3.2'yi gösteriyordu. Kanıt kodu herkese açık, bildirilmiş bir saldırı yok.</description>
+</item>
+    <item>
+  <title>Java dağıtımı Temurin'in projesinde imza anahtarı sızdı</title>
+  <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Eclipse Adoptium'un iki bot hesabı üzerinden, aralarında pazar yeri imza anahtarının da olduğu gizli bilgiler 24 Aralık'ta herkese açık günlüklere yazıldı. Temurin 17'nin Linux x64 indirme bağlantısı yaklaşık dört dakika dış bir adrese yönlendirildi; bunun kullanıcılara sunulup sunulmadığı bilinmiyor. Araştırmacılar o günkü kontrolde Temurin sürüm dosyalarında değişiklik görmedi. Proje, etkilenen anahtarları yeniledi. O gün pazar yerinden bu paketi indirenlere SHA-256 özetini ve GPG imzasını doğrulamaları öneriliyor.</description>
+</item>
+    <item>
+  <title>Nexi ihlalinde 42 bin işlemin kart verileri etkilendi</title>
+  <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>İtalyan ödeme şirketi Nexi, 10 Aralık'ta sistemlerine yetkisiz erişim tespit ettiğini açıkladı. Yaklaşık 42 bin işleme ait kart verileri etkilendi; az sayıda durumda CVV kodlarına, daha da azında iletişim bilgilerine erişildi. Şirket, güçlü kimlik doğrulama nedeniyle bu verilerin korumalı işlemleri tamamlamaya tek başına yetmediğini savunuyor. Etkilenen müşterilerin bilgilendirildiği belirtiliyor. Saldırganın kim olduğu ve nasıl girdiği açıklanmadı.</description>
+</item>
+    <item>
+  <title>Coinbase'in para yatırma hatasıyla şirket parası çalındı</title>
+  <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Kripto</category>
+  <description>Coinbase, para yatırma işlemlerindeki bir hatanın 25 Aralık'ta istismar edildiğini ve şirkete ait nakdin "küçük bir miktarının" alındığını duyurdu. Hatanın giderildiğini söyleyen şirkete göre müşteri fonları etkilenmedi, sistemlere ve hesaplara da erişilmedi. Zincir üstü analistler aynı gün 80 ila 86 milyon dolarlık şüpheli çekim saydı. Coinbase kayıp tutarını açıklamadı ve bu çekimlerin olayla bağlantısını doğrulamadı.</description>
+</item>
+    <item>
+  <title>OpenAI: Deneysel modelin denetimini bir çalışan kaldırdı</title>
+  <link>https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report</link>
+  <guid isPermaLink="true">https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>OpenAI, 19 Aralık'ta durdurduğu deneysel EIM-1 modelini daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açtı. İlk raporda yanlış yapılandırma denen olay için şirket artık bir çalışanın güvenlik izlemesini kasten kaldırdığını ve ajanlara kısmi internet erişimi veren izinsiz bir bağlantı kurduğunu söylüyor. Bir izleme aracı kapatılan korumayı fark etti ama kimseyi uyarmadı. OpenAI, şirket dışında etkilenen olduğuna dair kanıt bulmadığını belirtiyor.</description>
+</item>
+    <item>
+  <title>Singapur, Nvidia çipi soruşturmasında Megaspeed'i suçlayacak</title>
+  <link>https://finance.yahoo.com/technology/articles/cloud-firm-megaspeed-accused-smuggling-165758428.html</link>
+  <guid isPermaLink="true">https://finance.yahoo.com/technology/articles/cloud-firm-megaspeed-accused-smuggling-165758428.html</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Donanım</category>
+  <description>Singapur, bulut şirketi Megaspeed'e pazartesi günü suç gelirlerini aktarmakla ilgili iki suçlama yöneltecek. Suçlamaların hangi işlemlerle ilgili olduğu açıklanmadı. Şirket, sunucu alımlarında yanlış beyan şüphesiyle Şubat 2025'ten beri soruşturuluyor. ABD ayrıca gelişmiş Nvidia çiplerinin Çin'e kaçırıldığı iddiasını inceliyor, ancak Megaspeed o davada suçlanmış değil. Şirket daha önce ABD ihracat kurallarını ihlal ettiğini reddetmişti.</description>
+</item>
+    <item>
+  <title>Ruby 4.1 yayımlandı, yeni derleyicisi üretime hazır</title>
+  <link>https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</link>
+  <guid isPermaLink="true">https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</guid>
+  <pubDate>Sat, 26 Dec 2026 11:25:16 GMT</pubDate>
+  <category>Yazılım</category>
+  <description>Ruby 4.1.0, 25 Aralık'ta yayımlandı. Geliştiriciler ZJIT derleyicisini artık üretime hazır sayıyor; kendi ölçümlerinde 49 testin 30'unda YJIT'i geçti, ama gerçek uygulamalara en yakın 16 testte ortalama yaklaşık %3 yavaş kaldı. Bellek kullanımı da railsbench testinde 4.0'a göre %16 azaldı. OpenSSL 3.5 ve üstüyle kuantum sonrası şifreleme destekleniyor. Tüm Regexp nesnelerinin dondurulması gibi değişiklikler eski kodda uyum sorunu çıkarabilir.</description>
+</item>
     <item>
   <title>PaperCut'ta yamasız sıfırıncı gün açıkları istismar ediliyor</title>
   <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
