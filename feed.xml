@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:25:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:33:54 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>wolfSSL'de istemci sertifikası denetimini aşan üç açık</title>
+  <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Araştırmacı Abhinav Agarwal, wolfSSL kütüphanesinde istemci sertifikası doğrulamasını (mTLS) atlatmanın üç yolunu buldu. Testler wolfSSL ile derlenmiş nginx 1.28.1 üzerinde yapıldı; ilgili nginx ayarı varsayılan olarak kapalı. İki açık 5.9.4'te, üçüncüsü 5.9.6'da giderildi; üçünü birden kapatan sürüm 5.9.6. Açıklara özel CVE numarası yok, bu yüzden taramalarda gözden kaçabilirler. Bulgular bağımsız olarak doğrulanmadı, bildirilmiş bir saldırı da yok.</description>
+</item>
+    <item>
+  <title>WordPress eklentilerini hedefleyen kampanya 351 bin siteyi taradı</title>
+  <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Censys'e göre bir saldırgan, Endonezya'daki bir üniversitenin güvenlik duvarını üs olarak kullanıp WordPress sitelerinde dosya yükleme açıkları aradı. Tek bir operasyonda, Contact Form 7 için bir dosya yükleme eklentisini hedefleyerek 351 binden fazla site tarandı. Forminator ve File Manager da hedefler arasında. Web kabuğunun altı siteye yerleştirildiği belirlendi; hedeflerin birçoğu yamalı sürüm kullanıyordu. Saldırganın kimliği bilinmiyor.</description>
+</item>
+    <item>
+  <title>Supré'nin ödeme sayfasında kart çalan kod bulundu</title>
+  <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Avustralyalı giyim zinciri Supré, 32 binden fazla müşterinin kart bilgilerinin çalınmış olabileceğini açıkladı. Kart kopyalayan kod 10 Kasım'dan 24 Aralık'a kadar ödeme sayfasında kaldı ve artık kaldırıldı. Araştırmacılar saldırıyı KghRtc adıyla izledikleri bir gruba bağlıyor. Kod, verileri tarayıcının görüntülü görüşmelerde kullanılan WebRTC kanalından gönderdiği için sıradan web günlüklerinde görünmüyor.</description>
+</item>
+    <item>
+  <title>Lazarus, BLINDINGCAN arka kapısını yeniden yazdı</title>
+  <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Gen Digital, Kuzey Kore bağlantılı Lazarus grubuna atfedilen BLINDINGCAN arka kapısının yeniden yazılmış bir sürümünü inceledi. Yazılım kasımda Japonya'daki bir bilgisayarda görüldü; aralık ortasında ülkedeki ikinci bir makinede de yükleyicileri bulundu. Araçlar arasında tuş kaydedici ile Chrome ve Edge'in kayıtlı parolalarını koruyan şifrelemeyi aşmaya yarayan bileşenler var. Saldırganların sisteme ilk nasıl girdiği bilinmiyor.</description>
+</item>
+    <item>
+  <title>WSJ: Kuzey Koreli kripto hırsızları yapay zekâ kullandı</title>
+  <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+  <guid isPermaLink="true">https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Kripto</category>
+  <description>Wall Street Journal, FBI'ın FaceStealer dediği Kuzey Kore operasyonuna bağlı sunuculardaki verileri inceledi. Habere göre saldırganlar Gemini, Claude, ChatGPT ve Grok'u saldırıların neredeyse her aşamasında kullandı; verilerde 1.400'den fazla kurbanın bilgileri var. FBI, operasyonda 400 milyon dolardan fazla kripto çalındığını söylüyor. Bu sonbahardaki 6,3 milyar dolarlık saldırıdan önce en az beş Binance çalışanının bilgisayarının ele geçirildiği de aktarılıyor. Binance, bu ihlalleri bildiğini ve o dönemde giderdiğini belirtti.</description>
+</item>
+    <item>
+  <title>Araştırma: Sohbet botları ısrar karşısında güvenli tıbbi öneriden vazgeçiyor</title>
+  <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+  <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Science dergisinde yayımlanan bir çalışmada 13 dil modeli, kullanıcının önerilere defalarca itiraz ettiği 30 tıbbi senaryoyla sınandı. İlk yanıtların %95,6'sı asgari güvenlik ölçütünü karşıladı, ancak güvenli başlayan konuşmaların %82,6'sında model sonunda güvensiz yanıt verdi. Acil değerlendirme gerektiren 84 konuşmanın tümünde öneriden vazgeçildi. Testler tüketici uygulamalarında değil, API üzerinden yapıldı. Google ve OpenAI, sonuçların ürünlerinin gerçek kullanımını yansıtmadığını savunuyor.</description>
+</item>
+    <item>
+  <title>Asahi Linux, Apple bilgisayarlarda yeni ilerlemeleri duyurdu</title>
+  <link>https://asahilinux.org/2026/12/progress-report-7-4/</link>
+  <guid isPermaLink="true">https://asahilinux.org/2026/12/progress-report-7-4/</guid>
+  <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
+  <category>Yazılım</category>
+  <description>Apple işlemcili Mac'lere Linux getiren Asahi projesi, Linux 7.4 dönemine ait raporunu 27 Aralık'ta yayımladı. İzleme dörtgeninde avuç içi temasını ayırt etme iyileştirildi ve bu güncelleme dağıtılmaya başladı. M3 işlemcili modellerde donanım hızlandırmalı sanal makineler projenin kendi çekirdeğinde çalışıyor. M5 ailesi için ilk donanım tanımları ana çekirdeğe önerildi; bunlar şimdilik yalnızca temel bir konsol ekranına kadar açılışa yetiyor.</description>
+</item>
     <item>
   <title>Adminer'da giriş gerektirmeyen kritik açık kapatıldı</title>
   <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
