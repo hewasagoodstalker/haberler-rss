@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:33:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:50:31 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>HaloPSA'da girişsiz saldırı kodu yayımlandı, barındırılan hizmet kapatıldı</title>
+  <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Servis yönetimi yazılımı HaloPSA'da giriş yapmadan sunucuda kod çalıştırmayı sağlayan bir saldırı zinciri 27 Aralık'ta herkese açık yayımlandı. Halo, önlem olarak barındırdığı tüm sunucuları çevrimdışı aldı ve güvenlik duvarı günlüklerinde ihlal kanıtı bulmadığını açıkladı. Haber yayımlandığında kendi sunucusunu işletenler için düzeltilmiş sürüm yoktu. Halo onlara /api/tickets ve /api/kbarticle/vote yollarına POST isteklerini engellemeyi, bu mümkün değilse sunucuyu kapatmayı öneriyor. Bildirilmiş bir saldırı yok.</description>
+</item>
+    <item>
+  <title>Cacti'de yamasız açık girişsiz yönetici hesabı açtırıyor</title>
+  <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Ağ izleme aracı Cacti'nin 1.2.0 ile 1.2.31 arası sürümlerindeki 9.8 puanlı açık, giriş yapmadan kalıcı yönetici hesabı oluşturmaya izin veriyor. Saldırı yalnızca nginx'in, dosyanın var olup olmadığına bakmadan istekleri PHP-FPM'e ilettiği kurulumlarda işliyor. Kanıt kodu herkese açık, düzeltilmiş sürüm henüz yok; doğrulanmış bir saldırı bildirilmedi. Geçici önlem olarak arayüze erişimin kısıtlanması ve nginx'e dosya denetimi eklenmesi öneriliyor. Bunlar önceden açılmış hesapları silmediği için kullanıcı listesi de gözden geçirilmeli.</description>
+</item>
+    <item>
+  <title>Apache ActiveMQ'da kimlik doğrulamasız kod çalıştırma açığı</title>
+  <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>ActiveMQ Classic'teki kritik CVE-2026-149118, WebSocket bağlayıcısı açık ve erişilebilir olan sunucularda giriş yapmadan kod çalıştırmaya izin veriyor. 5.14.0-5.19.12 ve 6.0.0-6.4.0 sürümleri etkileniyor; düzeltme 5.19.13 ve 6.4.1'de. Bağlayıcı güncel sürümlerde varsayılan olarak kapalı, ancak 5.19.6 ve 6.2.5'in varsayılan ayarlarında açıktı ve eski ayar dosyalarıyla taşınmış olabilir. Haber yayımlandığında bildirilmiş bir saldırı yoktu.</description>
+</item>
+    <item>
+  <title>Vim'de dosya açmak komut çalıştırmaya yetebiliyor</title>
+  <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Metin düzenleyici Vim'deki 8.5 puanlı CVE-2026-160591, özel hazırlanmış bir dosya açıldığında komut çalıştırılmasına yol açabiliyor. Unix benzeri sistemlerde terminalde çalışan, 9.2.1608 öncesi sürümler etkileniyor; grafik arayüzlü sürüm etkilenmiyor. 9.2.1608 bu açığı, 9.2.1611 ise aynı dönemde duyurulan altı açığın tümünü kapatıyor. Modeline özelliğini kapatmak tam koruma sağlamıyor, çünkü hazırlanmış tags dosyaları da kullanılabiliyor. Bildirilmiş bir saldırı yok.</description>
+</item>
+    <item>
+  <title>OpenSSH 10.7 güvenlik düzeltmeleriyle yayımlandı</title>
+  <link>https://www.openssh.org/releasenotes.html</link>
+  <guid isPermaLink="true">https://www.openssh.org/releasenotes.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>OpenSSH 10.7, 28 Aralık'ta çıktı. Sürüm, istemcinin varsayılan olarak kullanılmayan "-O proxy" kipinde, güvenilen ama kötü niyetli bir sunucuya bağlanınca uzaktan istismar edilebilen bir bellek hatasını kapatıyor. Kerberos ve LDNS ile ilgili sorunlar da giderildi; geliştiriciler hataların çoğunun pratikte zor tetiklendiğini belirtiyor. ssh-keygen artık varsayılan olarak Ed25519 yerine 384 bitlik ECDSA anahtarı üretiyor. Bazı değişiklikler eski yapılandırmalarda uyum sorunu çıkarabilir.</description>
+</item>
+    <item>
+  <title>Mistral'ın kodlama aracı Vibe'da yetkisiz erişim</title>
+  <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Mistral AI, kimliği bilinmeyen birinin kasım başında sınırlı sayıda Vibe çalışma ortamına eriştiğini müşterilerine bildirdi. Yalnızca 3 ve 4 Kasım'da oluşturulan ortamlar etkilendi. Kaynak kod, yüklenen dosyalar, oturum geçmişi ve kimlik bilgileri açığa çıkmış olabilir; şirket neyin kopyalandığını kesin olarak doğrulayamıyor. Mistral, erişimi saatler içinde kestiğini söylüyor ve bu ortamlarda bulunmuş olabilecek anahtarların değiştirilmesini öneriyor. Etkilenen müşteri sayısı açıklanmadı.</description>
+</item>
+    <item>
+  <title>Trump çip yasasını imzalamayacak, yasa yine de yürürlüğe girecek</title>
+  <link>https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html</link>
+  <guid isPermaLink="true">https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html</guid>
+  <pubDate>Mon, 28 Dec 2026 13:50:31 GMT</pubDate>
+  <category>Donanım</category>
+  <description>ABD Başkanı Trump, gelişmiş yapay zekâ çiplerinin ihracatını sıkılaştıran tasarıyı imzalamayacağını, ancak imzasız yasalaşmasına izin vereceğini 27 Aralık'ta duyurdu. Trump, tasarının Çin'le ilişkilere ciddi zarar verdiğini savunuyor. Metin, ihraç edilen çiplerde konum doğrulama veya benzeri önlemler istiyor, ihlal cezalarını artırıyor ve Nvidia'nın Blackwell çiplerinin Çin'e satışını yasaklıyor. Çin Ticaret Bakanlığı geçen hafta misilleme tehdidinde bulunmuştu.</description>
+</item>
     <item>
   <title>wolfSSL'de istemci sertifikası denetimini aşan üç açık</title>
   <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
