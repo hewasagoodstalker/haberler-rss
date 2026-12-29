@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:50:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:15:16 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>PaperCut, saldırılarda kullanılan açıklar için yama yayımladı</title>
+  <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>PaperCut'ın beklenen NG/MF güncellemeleri çıktı: 26.0.8 ve 25.0.15 sürümleri yedi açığı da kapatıyor. Şirkete göre saldırganlar, internete açık sunucularda kod çalıştırmak için dörde kadar açığı zincirledi; hangilerinin kullanıldığı henüz belirlenemedi. 24 ve öncesine düzeltme yok, Linux ve macOS'ta 26.0.8 öneriliyor. Yama önceden yapılmış bir sızmayı temizlemediği için tüm sunucularda ele geçirilme izlerinin aranması isteniyor.</description>
+</item>
+    <item>
+  <title>mailcow'da tüm posta kutularını açığa çıkarabilen açığa saldırı</title>
+  <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>E-posta sunucusu paketi mailcow, varsayılan açık gelen SOGo bileşenindeki bir açığın istismar edildiğini duyurdu. Giriş yapmadan dosya okumaya izin veren açık, sunucudaki tüm posta kutularına erişim sağlayan bir ana parolayı ortaya çıkarabiliyor. Düzeltme yalnızca 2026-12b sürümünde; 2026-12 ve 2026-12a açığı kapatmıyor. Ana parolayı elle belirleyenlerin güncellemeden sonra değiştirmesi gerekiyor. Kaç sunucunun etkilendiği ve posta okunup okunmadığı açıklanmadı.</description>
+</item>
+    <item>
+  <title>HaloPSA açığı istismar ediliyor, düzeltilmiş sürümler çıktı</title>
+  <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Halo, Halo2Shell adlı girişsiz saldırının, müşterilerin kendi işlettiği yamasız HaloPSA sunucularında sınırlı ölçüde kullanıldığını doğruladı. Huntress, 28 Aralık itibarıyla en az bir kurumun etkilendiğini ve olayın ilerlemeden durdurulduğunu bildirdi. Düzeltme kararlı 2.250.115 ve beta 2.264.9 sürümlerinde. Halo'nun barındırdığı sunucular yamalanıp yeniden açıldı; şirket bunlarda ihlal kanıtı görmediğini söylüyor. Yama eski sızmaları temizlemediği için günlüklerin de incelenmesi öneriliyor.</description>
+</item>
+    <item>
+  <title>Citrix'in bulut cihaz yönetiminden müşteri verileri çalındı</title>
+  <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Bulut</category>
+  <description>Citrix, 24 Aralık'ta Endpoint Management bulut hizmetine giren bir saldırganın müşteri verilerini kopyaladığını açıkladı. Müşteriye göre değişen veriler arasında ad, e-posta, telefon, cihaz konum geçmişi ve kimlik bilgileri bulunabilir. Şirket, etkilenen müşterilerin hizmette saklanan tüm parola ve anahtarlarını açığa çıkmış sayıyor ve değiştirilmelerini istiyor. Etkilenen kurum sayısı ve çalınan verilerin kullanılıp kullanılmadığı bilinmiyor. Müşterilerin kendi işlettiği XenMobile sunucuları bu veri hırsızlığının parçası değil.</description>
+</item>
+    <item>
+  <title>Ansible Galaxy ihlal sonrası çevrimdışı</title>
+  <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Otomasyon aracı Ansible'ın herkese açık paket deposu Galaxy, sunucularında kod çalıştıran zararlı paketler yüklenmesinin ardından cumartesiden beri kapalı. Son zararlı kod, Galaxy veritabanındaki GitHub OAuth anahtarlarını sorguluyordu; bunların çalındığı ya da kullanıldığı doğrulanmadı. Depodaki başka paketlerin değiştirilip değiştirilmediği de bilinmiyor. Araştırmacılar Galaxy'nin GitHub erişiminin iptal edilmesini, yayın anahtarlarının yenilenmesini ve 7 Aralık'tan sonraki indirmelerin incelenmesini öneriyor.</description>
+</item>
+    <item>
+  <title>Linux'ta IPv6 güvenlik duvarı kurallarını aşan açık</title>
+  <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>BunkerBuster adlı CVE-2026-157642, parçalanmış IPv6 paketleriyle Linux güvenlik duvarının engellediği hizmetlere ulaşılmasını sağlayabiliyor. Gösterimde araştırmacılar engellenmiş bir SSH portuna erişti, ancak SSH'nin kendi parola denetimi devrede kaldı. Düzeltme 6.6.166, 6.12.123, 6.18.69, 7.3.10 ve 7.4 çekirdeklerinde. Haber yayımlandığında Ubuntu, Debian ve Red Hat güncellemeleri hazır değildi. Bu ay yamalanan benzer IPv6 açığının düzeltmesi bunu kapatmıyor; bildirilmiş bir saldırı yok.</description>
+</item>
+    <item>
+  <title>Anthropic, Claude Desktop'taki gizli cihaz denetimini kaldırdı</title>
+  <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+  <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
+  <pubDate>Tue, 29 Dec 2026 13:15:16 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Anthropic, araştırmacıların ortaya çıkardığı cihaz denetimini Claude Desktop'tan kaldırdı. Şirkete göre sahte hesapları bulmayı amaçlayan test 15-27 Aralık'ta sürdü ve uygulamayı kullanan bireysel hesapların %10'undan azını kapsadı. Özetlenmiş cihaz kimlikleri, donanım, ağ ve güvenlik bilgileri toplandı; şirket sohbet ve belgelerin alınmadığını söylüyor. Anthropic, kodun testin gerektirdiğinden geniş olduğunu kabul etti. Yasal zorunluluklar dışında verilerin silindiğini belirtiyor.</description>
+</item>
     <item>
   <title>HaloPSA'da girişsiz saldırı kodu yayımlandı, barındırılan hizmet kapatıldı</title>
   <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
