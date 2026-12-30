@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:15:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:29:41 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>SonicWall SMA 1000 açığı CISA'nın istismar listesinde</title>
+  <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>CISA, SonicWall SMA 1000 uzaktan erişim cihazlarındaki 9.8 puanlı CVE-2026-152654'ü aktif istismar gerekçesiyle KEV kataloğuna ekledi. Yönetim arayüzüne ulaşabilen saldırgan giriş yapmadan ayarları okuyup değiştirebiliyor; SSH de erişilebilirse işletim sistemini ele geçirebiliyor. SonicWall ise yalnızca şüpheli denemelerden söz ediyor, müşteri sistemlerinin etkilendiği doğrulanmadı. Beazley Security'nin ayrı duyurusuna göre düzeltme 12.4.3-04052 ve üstünde; yönetim arayüzünün internete kapatılması da öneriliyor.</description>
+</item>
+    <item>
+  <title>GLPI, CAREL ve Nu.Validator açıkları istismar ediliyor</title>
+  <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>CISA, 29 Aralık'ta dört açığı daha aktif istismar listesine aldı. Bunlar GLPI'daki 2020 tarihli bir açık, GLPI'ın genericobject eklentisi, CAREL boss soğutma ve iklimlendirme denetim sistemi ile W3C ihlalinde kullanılan Nu.Validator açığı. Düzeltmeler sırasıyla GLPI 9.5.2, genericobject 2.14.15, CAREL Service Pack 1.15.0 ve Nu.Validator 26.12.22 sürümlerinde. CAREL, istismarı kasımda fark ettiğini söylüyor. GLPI açıklarının saldırılarda nasıl ve kimlerce kullanıldığı bilinmiyor.</description>
+</item>
+    <item>
+  <title>QEMU açığı sanal makineden ana sunucuya geçişe izin veriyor</title>
+  <link>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>QEMU'nun vhost-net ağ bileşenindeki CVE-2026-137688, sanal makinede yönetici yetkisi olan birinin ana sunucuda kod çalıştırmasını sağlayabiliyor. Araştırmacılar laboratuvarda Proxmox VE 9.2'de 22 denemenin tümünde root yetkisi aldı; bildirilmiş bir saldırı yok. Proxmox düzeltmeyi pve-qemu-kvm 11.1.3-5 ile yayımladı. Haber yayımlandığında Debian ve Red Hat paketleri hazır değildi, Ubuntu açığı değerlendiriyordu. Barındırma şirketi netcup, sunucuların içeriden yeniden başlatılmasının yetmediğini, tamamen kapatılıp açılması gerektiğini belirtiyor.</description>
+</item>
+    <item>
+  <title>Laravel Livewire'da girişsiz kod çalıştırma açığı kapatıldı</title>
+  <link>https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>PHP ile web arayüzü geliştirmede kullanılan Livewire'ın 4.3.2 ile 4.4.13 arası sürümlerindeki kritik açık, giriş yapmadan sunucuda kod çalıştırılmasına yol açabiliyor. Saldırganın, sayfalama özelliği WithPagination'ı kullanan bir bileşene erişebilmesi yeterli. Düzeltme 4.4.14 sürümünde ve güncelleme dışında geçici bir çözüm yok. Açığın CVE numarası bulunmuyor, GHSA-cj62-77f8-5j8p koduyla izleniyor. Livewire bir saldırıdan söz etmiyor; hedef alındığından şüphelenenlere APP_KEY ve diğer gizli bilgileri yenilemeleri öneriliyor.</description>
+</item>
+    <item>
+  <title>iVerify: P7 zararlısı binlerce iPhone'a bulaştı</title>
+  <link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>iVerify, DarkSword'dan türetilen bir istismar kitiyle yayılan P7 adlı zararlının 90'dan fazla ülke ve bölgede binlerce iPhone'a bulaştığını bildirdi. Sahte video sitesi üzerinden gelen yazılım iCloud Anahtar Zinciri'ni, kripto cüzdanı verilerini, notları ve WeChat mesajlarını hedefliyor. Komuta sunucularının adreslerini marka logolarının pikselleri içinde saklıyor. Haberde bulaşma sayısının nasıl hesaplandığı açıklanmıyor. Eski iOS kullananlara 27.3.1'e, iOS 27'yi desteklemeyen cihazlarda 18.7.13'e geçmeleri öneriliyor.</description>
+</item>
+    <item>
+  <title>Google: Saldırgan iki Gemini 4 modelinin kodunu kopyaladı</title>
+  <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Google, 24 ve 25 Aralık'ta bir saldırganın Gemini 4 Hydrogen ve Gemini 4 Carbon sürümlerine ait kodun kopyalarını aldığını açıkladı. Saldırgan, bir çalışanın kimlik bilgisiyle ilgili bir açık üzerinden ayrı bir bulut test ortamına girdi. Google erişimi kestiğini, modellerin değiştirildiğine ya da müşteri, kullanıcı ve eğitim verilerine erişildiğine dair işaret görmediğini söylüyor. Tam olarak nelerin alındığı ve açığın ayrıntıları paylaşılmadı. Şirket olayı belirli bir gruba bağlamadı.</description>
+</item>
+    <item>
+  <title>Yapay zekâyla Langlands programında büyük kanıt iddiası</title>
+  <link>https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/</link>
+  <guid isPermaLink="true">https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/</guid>
+  <pubDate>Wed, 30 Dec 2026 12:29:41 GMT</pubDate>
+  <category>Bilim</category>
+  <description>Kimliği bilinmeyen bir GitHub kullanıcısı, matematiğin farklı alanlarını birbirine bağlayan Langlands programının büyük bir bölümünü yapay zekâ yardımıyla kanıtladığını öne sürdü. İddia, genel lineer grupların tümünü kapsıyor. Paylaşılan dosyalar yaklaşık 18 milyon satır kod içeriyor ve 100 GB'a yaklaşıyor. MIT'den matematikçi Andrew Sutherland'in yapay zekâ destekli incelemesinde haber yayımlandığında hata bulunmamıştı, ancak inceleme sürüyordu. Kanıt henüz kesinleşmiş sayılmıyor.</description>
+</item>
     <item>
   <title>PaperCut, saldırılarda kullanılan açıklar için yama yayımladı</title>
   <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
