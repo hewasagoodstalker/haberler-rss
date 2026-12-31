@@ -5,6 +5,7 @@ from xml.sax.saxutils import escape
 
 MARKER = "<!-- ITEMS:"
 MAX_ITEMS = 100
+MAX_BODY = 480  # RSS okuyucu yaklaşık 500 karakterden sonrasını kesiyor
 CATEGORIES = {"Güvenlik", "Yapay zeka", "Yazılım", "Donanım", "Bulut", "Kripto", "Şirketler", "Bilim"}
 SECRET = re.compile(r"sk-ant-|gh[pousr]_[A-Za-z0-9]{20}|github_pat_")
 BAD_CHARS = re.compile(r"[\x00-\x1f\x7f\ud800-\udfff\ufffe\uffff]")
@@ -24,6 +25,17 @@ def text(item, key, low, high):
     if BAD_CHARS.search(value) or SECRET.search(value):
         fail(f"{key} izin verilmeyen içerik taşıyor")
     return value
+
+
+def shorten(body):
+    """Uzun metni son tam cümlede bitirir; okuyucu cümleyi ortadan kesmesin."""
+    if len(body) <= MAX_BODY:
+        return body
+    ends = [m.end() for m in re.finditer(r"[.!?](?= [A-ZÇĞİÖŞÜ])", body) if m.end() <= MAX_BODY]
+    if not ends or ends[-1] < 80:
+        fail(f"metin tam cümleyle kısaltılamadı ({len(body)})")
+    print(f"Metin kısaltıldı: {len(body)} -> {ends[-1]}")
+    return body[:ends[-1]]
 
 
 def link(item):
@@ -61,7 +73,7 @@ def main(path):
         if not isinstance(item, dict):
             fail("haber biçimi yanlış")
         title = text(item, "title", 3, 120)
-        body = text(item, "description", 80, 900)
+        body = shorten(text(item, "description", 80, 900))
         url = link(item)
         category = item.get("category")
         if category not in CATEGORIES:

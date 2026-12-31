@@ -57,8 +57,10 @@ jobs:
                BleepingComputer, The Hacker News ve güvenilir teknoloji yayınları var.
             3. Her haberin makalesini WebFetch ile kendin oku. Okuyamadığın bir makaleye dayanan haberi koyma.
                "link" alanı okuduğun makalenin https adresi olsun, sorgu parametresi ve # olmadan.
-            4. "title" kısa bir Türkçe başlık olsun. "description" 3 ile 5 cümlelik (yaklaşık 250-500 karakter)
-               düz Türkçe metin olsun, içinde adres ve biçimlendirme olmasın.
+            4. "title" kısa bir Türkçe başlık olsun. "description" 3 ile 5 cümlelik (300-430 karakter,
+               boşluklar dahil en fazla 480) düz Türkçe metin olsun, içinde adres ve biçimlendirme olmasın.
+               RSS okuyucu 500 karakterden sonrasını kesiyor. Haber siteye gitmeden anlaşılsın:
+               ne olduğunu, kimi etkilediğini ve varsa ne yapılması gerektiğini en başta yaz.
             5. Makalenin söylediğinden fazlasını yazma. "Erişilebilir durumdaydı" ile "alındı" gibi
                farkları koru. Doğrulanmamış iddiaları ve şirketlerin kendi ölçümlerini öyle olduklarını
                belirterek yaz.
