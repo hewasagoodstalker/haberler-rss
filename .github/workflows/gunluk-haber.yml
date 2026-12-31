@@ -1,10 +1,10 @@
-# Her sabah 08:00 (İstanbul) civarında Claude günün haberlerini seçip feed.xml'e ekler.
+# Her gece 00:00'a (İstanbul) zamanlanır, GitHub geciktirebilir. Claude günün haberlerini seçip feed.xml'e ekler.
 # Claude yalnızca arama yapar, sayfa okur ve JSON döndürür; yayınlayan ayrı ve sade bir adımdır.
 name: Günlük haber akışı
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "0 21 * * *"
   workflow_dispatch:
     inputs:
       deneme:
