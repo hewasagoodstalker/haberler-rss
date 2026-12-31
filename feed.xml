@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:29:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:51:36 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>VMware vCenter açığı CISA'nın istismar listesine girdi</title>
+  <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>CISA, 30 Aralık'ta aktif istismar gerekçesiyle sekiz açığı KEV kataloğuna ekledi. Listeye yeni giren ürün VMware vCenter; diğer açıklar daha önce saldırıları duyurulan Trellix HX ve PaperCut'ta. vCenter'daki 7.2 puanlı CVE-2026-149566 komut çalıştırmaya izin veriyor, ancak ağ erişimi ve yönetici yetkisi gerektiriyor. Broadcom yamayı 17 Aralık'ta yayımlamıştı; saldırıların nasıl ve kimlerce yapıldığı bilinmiyor. ABD federal kurumlarının bu açığı 2 Ocak'a kadar kapatması gerekiyor.</description>
+</item>
+    <item>
+  <title>NetScaler açığıyla 8 saniyede 94 cihazdan oturum alındı</title>
+  <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>SOCRadar'a göre bir saldırgan, 24 Aralık'ta 69 ülkedeki 9.337 Citrix NetScaler cihazını CVE-2026-19490 için taradı. Giriş denetimini aşmaya yarayan 9.3 puanlı açık ağustosta yamalanmıştı. Açıklı bulunan 98 cihazın 94'ü sekiz saniyede geçerli oturum çerezi döndürdü. Ayrı bir açıkla root yetkisi alma denemesi başarısız oldu; iç sistemlere ulaşılıp ulaşılmadığı bilinmiyor. Araştırmacılar saldırıda bir yapay zekâ ajanının kullanılmış olabileceğini düşünüyor, saldırganın kimliği ise belirsiz.</description>
+</item>
+    <item>
+  <title>Ubiquiti, UniFi OS'ta on açığı kapattı</title>
+  <link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Ubiquiti, yönlendirici, güvenlik duvarı ve kayıt cihazlarında kullanılan UniFi OS'ta on açığı gideren güncellemeler yayımladı. 9.0 puanlı CVE-2026-162357, ağa erişebilen birinin belirli koşullarda kimlik doğrulamasını aşmasını sağlayabiliyor. 9.6 puanlı iki açık ise düşük yetkili kullanıcılara hassas bilgileri gösterebiliyor. Düzeltmeler Express 7'de 5.2.18, UniFi OS Server'da 6.0.27, Dream Machine ve Cloud Gateway gibi diğer cihazlarda 6.1.13 sürümünde. Açıkların saldırılarda kullanıldığına dair kanıt yok.</description>
+</item>
+    <item>
+  <title>GitHub, Actions iş akışlarını etkileyebilecek açığı kapattı</title>
+  <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>GitHub, otomatik derleme ve dağıtım hizmeti Actions'ta bazı iş akışlarının ele geçirilmesine yol açabilecek bir açığı giderdi. Şirket sorunu 29 Aralık gecesi öğrendi; ertesi gün alınan önlemler hizmette gecikmelere neden oldu. GitHub'ın teknoloji direktörü, yamanın tamamlandığını ve hizmetin normale döndüğünü söylüyor. Şirkete göre kullanıcıların bir şey yapması gerekmiyor. Açığın teknik ayrıntıları ve istismar edilip edilmediği açıklanmadı; ayrıntılı bir rapor yayımlanacak.</description>
+</item>
+    <item>
+  <title>Apache Vakfı'nın iç sistemlerine demo sunucusundan girildi</title>
+  <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Apache Yazılım Vakfı, bir saldırganın bazı iç sistemlere, yedeklere ve orada saklanan kimlik bilgilerine ulaştığını açıkladı. 8 Aralık'ta fark edilen olayda giriş noktası, ziyaretçilere yönetici hesabı veren herkese açık Syncope demosuydu. Verilerin kopyalanıp kopyalanmadığı belirtilmiyor; vakıf, projelerin kaynak kodunun ve sürümlerinin etkilenmediğini düşünüyor. Kullanılan CVE-2026-149407, Syncope 4.1.5 ve 4.2.0'da düzeltildi. Yöneticilerin ConnId CMD bağlayıcısının kurulumda kalmadığını da denetlemesi öneriliyor.</description>
+</item>
+    <item>
+  <title>NIST, P-256 ve Ed25519'dan çıkış takvimini öne çekti</title>
+  <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Bilim</category>
+  <description>ABD standart kurumu NIST, yaygın kullanılan P-256 ve Ed25519 dahil 384 bitten küçük eliptik eğrileri kullanımdan kaldırılacaklar arasına aldı. Bunlar 2027 sonundan itibaren yeni imza ve anahtar oluşturmada onaylı sayılmayacak; eski imzalar doğrulanabilecek. ABD kurumları, yapay zekâ laboratuvarlarının matematiksel bulgularının bazı şifreleme yöntemleri için risk oluşturduğunu söylüyor, ancak bulguları ve laboratuvarları açıklamıyor. DSA, eski Diffie-Hellman grupları ve eşleme tabanlı şifreleme için hemen önlem alınması isteniyor. Çalışan bir sisteme yönelik saldırı bildirilmedi.</description>
+</item>
+    <item>
+  <title>Reuters: Google, 2027'de çip sayısında Nvidia'yı yakalayabilir</title>
+  <link>https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027</link>
+  <guid isPermaLink="true">https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027</guid>
+  <pubDate>Thu, 31 Dec 2026 12:51:36 GMT</pubDate>
+  <category>Donanım</category>
+  <description>Reuters'ın adı açıklanmayan iki kaynağına göre Google, 2027'de kendisi için üretilecek yapay zekâ çipi sayısının Nvidia'nınkine yaklaşmasını bekliyor. UBS, Google için 9 milyon, Nvidia için 8,8 milyon çip öngörüyor; JPMorgan'ın tahmini ise 9,5 milyona karşı 10,3 milyon. Bankalar farklı yöntemlerle sayıyor ve eşit adet, eşit işlem gücü anlamına gelmiyor. Google yorum yapmadı, Nvidia ise Reuters'ın sorusuna yanıt vermedi.</description>
+</item>
     <item>
   <title>SonicWall SMA 1000 açığı CISA'nın istismar listesinde</title>
   <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
