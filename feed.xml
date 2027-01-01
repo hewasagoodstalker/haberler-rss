@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:51:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:50:30 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>ByteDance UI-TARS açığı istismar ediliyor, npm paketi yamasız</title>
+  <link>https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/</link>
+  <guid isPermaLink="true">https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>ByteDance'in açık kaynaklı yapay zekâ ajanı UI-TARS'ın MCP sunucularındaki 10.0 puanlı CVE-2026-81735, VulnCheck'in istismar edilen açıklar listesine girdi. HTTP kipinde çalışan komut sunucusuna ulaşabilen herkes parolasız komut çalıştırabiliyor. Düzeltme GitHub'da var, ancak haber yayımlandığında npm'e ulaşmamıştı. HTTP sunucularının durdurulması ya da stdio kipine geçirilmesi öneriliyor. Saldırıların ölçeği bilinmiyor.</description>
+</item>
+    <item>
+  <title>glibc'deki 26 yıllık açık yerel kullanıcıya root veriyor</title>
+  <link>https://thecybersecguru.com/news/cve-2026-136270-glibc-linux-root-without-password/</link>
+  <guid isPermaLink="true">https://thecybersecguru.com/news/cve-2026-136270-glibc-linux-root-without-password/</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Linux'un temel kütüphanesi glibc'deki CVE-2026-136270, sistemde hesabı olan birinin parolasız root yetkisi almasını sağlayabiliyor. Açık Debian, Ubuntu, RHEL ve Fedora gibi dağıtımlarda gösterildi; teknik ayrıntılar 29 Aralık'ta yayımlandı. Dağıtımlar 8 Aralık'ta düzeltilmiş paketler çıkarmaya başladı. Paketi güncelleyip sistemi yeniden başlatmak gerekiyor. İstismar kodu yayımlanmadı, bildirilmiş bir saldırı da yok.</description>
+</item>
+    <item>
+  <title>ZeroTier'a sızıldı, ağların yeniden kurulması isteniyor</title>
+  <link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Sanal ağ hizmeti ZeroTier, 18-22 Aralık'ta sistemlerine yetkisiz erişildiğini açıkladı. Saldırganlar Legacy Central platformunda, sıfırıncı gün olduğundan şüphelenilen ve artık yamalanan bir açığı kullandı. Ağ ayarlarını değiştirmeye yarayan anahtarlar erişilebilir durumdaydı, ancak bunlara erişildiğine dair kanıt yok. Şirket, ağların yeniden oluşturulmasını ve MFA'nın sıfırlanmasını öneriyor. Kullanıcının kendi işlettiği denetleyiciler etkilenmedi.</description>
+</item>
+    <item>
+  <title>Zoho'dan müşteri iletişim ve fatura bilgileri çalındı</title>
+  <link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Zoho, sosyal mühendislikle iki çalışan hesabını ele geçiren saldırganların müşteri kayıtlarından bilgi kopyaladığını açıkladı. Ad, e-posta, telefon, abonelik ve fatura ayrıntıları açığa çıkmış olabilir. Şirkete göre parolalar, kart ve banka numaraları ile uygulamalarda saklanan iş verileri etkilenmedi. Müşterilerden, farklı bir hesaba ödeme isteyen mesajlara uymamaları isteniyor. Etkilenen müşteri sayısı ve sızmanın tarihi açıklanmadı.</description>
+</item>
+    <item>
+  <title>Anthropic, Google'dakine benzer saldırıyı engellediğini bildirdi</title>
+  <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Anthropic, Google'ın Gemini 4 kodunun kopyalandığı olaya benzer bir siber saldırının hedefi oldu. Reuters'ın konuyu bilen bir kaynağına göre şirket girişimleri fark edip engelledi. CEO Dario Amodei de bu haftaki saldırılarda ele geçirilmediklerini söyledi ve güvenliğin yeni yılda en büyük öncelikleri olacağını belirtti. Kod, model ya da müşteri verisi çalındığına dair kanıt yok. İki saldırının arkasında aynı kişilerin olup olmadığı bilinmiyor.</description>
+</item>
+    <item>
+  <title>Bittensor'dan uygulanmayan yama yüzünden 229 bin TAO çekildi</title>
+  <link>https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084</link>
+  <guid isPermaLink="true">https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Kripto</category>
+  <description>Bittensor ağında altı hesabı ele geçiren bir saldırgan, beşinden yaklaşık 229 bin TAO çekti. Opentensor Vakfı'na göre neden, cüzdan sahipliğini doğrulayan RISC Zero kütüphanesindeki bir açıktı; düzeltme 10 Aralık'ta çıkmış ama uygulanmamıştı. Yaklaşık 159 bin TAO ağ dışına aktarıldı, 70 bini geliştiricilerce güvenceye alındı. Duraklatılan ağ 31 Aralık'ta normale döndü. Kurucu ortak Jacob Steeves, kalan zararın TAO olarak karşılanacağını söyledi.</description>
+</item>
+    <item>
+  <title>Oracle'ın OpenAI çipleri için 16 milyar dolar borçlandığı bildirildi</title>
+  <link>https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html</link>
+  <guid isPermaLink="true">https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html</guid>
+  <pubDate>Fri, 01 Jan 2027 01:50:30 GMT</pubDate>
+  <category>Donanım</category>
+  <description>The Information'ın haberine göre Oracle, OpenAI'ın özel tasarım Jalapeño çiplerini almak için Broadcom'dan yaklaşık 16 milyar dolar borç alacak. Oracle'ın çiplerin sahibi olup bunları OpenAI'a kiralaması da mümkün. İki şirket daha önce 15,7 milyar dolara kadar kredi bildirmiş, ancak birbirlerinin adını vermemişti. Oracle geçen çeyrekte 24,4 milyar dolar nakit açığı açıklamıştı ve bu mali yıl 90-95 milyar dolar yatırım harcaması öngörüyor.</description>
+</item>
     <item>
   <title>VMware vCenter açığı CISA'nın istismar listesine girdi</title>
   <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
