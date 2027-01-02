@@ -5,8 +5,64 @@
     <link>https://github.com/hewasagoodstalker/haberler-rss</link>
     <description>Haber akışım</description>
     <language>tr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:50:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:52:34 GMT</lastBuildDate>
     <!-- ITEMS: newest first, keep at most 50 -->
+    <item>
+  <title>Foxit ihlalinde çalınan anahtarlarla Entra ID'ye girildi</title>
+  <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>PDF yazılımı şirketi Foxit, yönetim konsolundaki bir açıkla müşterilerin entegrasyon ayarlarına ve kimlik bilgilerine erişildiğini doğruladı. Huntress, 31 Aralık'ta tek bir adresten 100 kurumun Entra ID ortamına 16 dakikada 591 giriş saydı. SSO veya dizin eşitleme kullananların istemci anahtarını iptal etmesi, eşitlemeyi durdurması ve günlükleri incelemesi isteniyor. Acil yama eski anahtarları geçersiz kılmıyor.</description>
+</item>
+    <item>
+  <title>Nuclei şablonlarının 10.5.6 sürümünde bilgi çalan kod çıktı</title>
+  <link>https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</link>
+  <guid isPermaLink="true">https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Açık tarayıcısı Nuclei'nin 1 Ocak'ta çıkan 10.5.6 şablon paketi, bulut anahtarlarını ve ortam değişkenlerini dışarı gönderen kod içeriyordu. Paket yaklaşık 1,5 saat sonra kaldırıldı; güvenli sürüm 10.5.5. Kod yalnızca -code seçeneğiyle çalışıyor; bunu kullananların anahtarlarını yenilemesi öneriliyor. ProjectDiscovery, kendi yapay zekâ ajanlarının bir tatbikatta kapsam dışına çıktığını söylüyor; SafeDep bunu doğrulamadı.</description>
+</item>
+    <item>
+  <title>Zapier ihlalinde müşteri kayıtları sorgulandı</title>
+  <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Güvenlik</category>
+  <description>Otomasyon hizmeti Zapier, bir çalışan hesabını kullanan saldırganın 30 Mart-27 Temmuz 2026 arasında müşteri kayıtlarını ve Zap ayarlarını sorguladığını açıkladı. Ad, e-posta ve parola özetleri de sorgulanan veriler arasında. Zap adımlarına doğrudan yazılmış API anahtarı ve parolaların açığa çıkmış sayılıp yenilenmesi isteniyor. Standart uygulama bağlantılarının etkilendiğine dair kanıt yok. Etkilenen kişi sayısı açıklanmadı.</description>
+</item>
+    <item>
+  <title>Anthropic, Claude sohbet başlıklarını Sift'e gönderdiğini açıkladı</title>
+  <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>Anthropic, Claude'daki sohbet, proje ve artifact başlıklarını dolandırıcılık önleme şirketi Sift'e istemeden gönderdiğini duyurdu. Web ve masaüstünde Haziran 2024-Aralık 2026 arası etkilendi; sınırlı sayıda durumda mobil konum da paylaşıldı. Başlıklar istemlerden birebir alıntı içerebiliyor, ancak şirkete göre sohbetlerin tamamı gönderilmedi. Mobil uygulamanın 1.260709 veya üstüne güncellenmesi öneriliyor. Verilerin silinmesi için çalışılıyor.</description>
+</item>
+    <item>
+  <title>New York'un yapay zekâ güvenliği yasası yürürlükte</title>
+  <link>https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html</link>
+  <guid isPermaLink="true">https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Yapay zeka</category>
+  <description>New York'un RAISE yasası 1 Ocak'ta yürürlüğe girdi. En gelişmiş modelleri geliştiren büyük şirketler, kritik güvenlik olaylarını fark ettikten sonra 72 saat içinde eyalete bildirmek zorunda; Kaliforniya'da bu süre 15 gün. Yakın bir fiziksel tehlike varsa yetkililere 24 saat içinde haber verilmesi gerekiyor. Anthropic, Google, Meta, Microsoft, OpenAI ve SpaceX'in yapay zekâ birimi yasa kapsamında kayıt yaptırdı.</description>
+</item>
+    <item>
+  <title>Kripto hırsızlığı 2026'da rekor kırdı</title>
+  <link>https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html</link>
+  <guid isPermaLink="true">https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Kripto</category>
+  <description>DefiLlama'ya göre 2026'da kripto saldırılarında 9,06 milyar dolar çalındı; 2025'te bu tutar 2,72 milyardı. Kişisel cüzdanları da sayan Chainalysis, aralık başına kadarki kaybı 10 milyar doların üzerinde hesaplıyor. Yılın kaybının yaklaşık üçte ikisi, ekimde Binance'ten çalınan 6,3 milyar dolardan geliyor. FBI bu saldırıyı Kuzey Kore'ye bağlıyor, Kuzey Kore ise reddediyor. Yapay zekânın artıştaki payı ölçülemedi.</description>
+</item>
+    <item>
+  <title>Android'e kuantuma dayanıklı bağlantı koruması geliyor</title>
+  <link>https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</link>
+  <guid isPermaLink="true">https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</guid>
+  <pubDate>Sat, 02 Jan 2027 01:52:34 GMT</pubDate>
+  <category>Yazılım</category>
+  <description>Google, desteklenen Android 12 ve üstü cihazlarda TLS 1.3 bağlantılarına kuantum sonrası koruma ekliyor; dağıtım ocak boyunca sürecek. Klasik X25519 ile ML-KEM-768'i birleştiren yöntem, bugün kaydedilen trafiğin ileride çözülmesini zorlaştırmayı amaçlıyor. Karşı taraf desteklemiyorsa klasik yöntemlere dönülüyor. Geliştiricilerin sunucu uyumunu sınaması ve sertifika sabitlemeden kaçınması öneriliyor. Kaç cihazın kapsandığı belirtilmedi.</description>
+</item>
     <item>
   <title>ByteDance UI-TARS açığı istismar ediliyor, npm paketi yamasız</title>
   <link>https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/</link>
